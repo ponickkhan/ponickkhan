@@ -49,7 +49,7 @@
 
 ## ✨ Quote of the Day
 <!--QUOTE_START-->
-> "Inside every large program, there is a small program trying to get out." — **Tony Hoare**
+> "The function of good software is to make the complex appear simple." — **Grady Booch**
 <!--QUOTE_END-->
 
 ---
