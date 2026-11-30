@@ -49,7 +49,7 @@
 
 ## ✨ Quote of the Day
 <!--QUOTE_START-->
-> "The function of good software is to make the complex appear simple." — **Grady Booch**
+> "Optimism is an occupational hazard of programming: feedback is the treatment." — **Kent Beck**
 <!--QUOTE_END-->
 
 ---
