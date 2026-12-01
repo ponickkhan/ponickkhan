@@ -49,7 +49,7 @@
 
 ## ✨ Quote of the Day
 <!--QUOTE_START-->
-> "Optimism is an occupational hazard of programming: feedback is the treatment." — **Kent Beck**
+> "Programming isn't about what you know; it's about what you can figure out." — **Chris Pine**
 <!--QUOTE_END-->
 
 ---
