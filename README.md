@@ -1,56 +1,57 @@
-# 👋 Hi, I'm Rafi  
+<div align="center">
 
-<img align="right" alt="Coding" width="380" src="https://media.giphy.com/media/Y4ak9Ki2GZCbJxAnJD/giphy.gif">
+# Rafi Khan
 
-## 🚀 About Me
-- 💻 Backend Developer passionate about **scalable systems & clean architecture**  
-- 🔐 Interested in **Software Architecture, Security, and Development Patterns**  
-- ⚡ Experienced with **microservices, task queues, distributed workers, and containerized apps**  
-- 🌱 Currently sharpening my **DSA & Machine Learning** knowledge  
-- 📍 Based in **Dhaka, Bangladesh 🇧🇩**  
+**Software engineer · Dhaka, Bangladesh**
 
----
+Backend systems &nbsp; / &nbsp; Platform modernization &nbsp; / &nbsp; Distributed work
 
-## 🛠️ Tech Stack
+[In production](#in-production) &nbsp;·&nbsp; [Under the hood](#under-the-hood) &nbsp;·&nbsp; [After hours](#after-hours)
 
-**Languages & Frameworks**  
-![](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![](https://img.shields.io/badge/PHP-777BB4?style=flat&logo=php&logoColor=white)
-![](https://img.shields.io/badge/Go-00ADD8?style=flat&logo=go&logoColor=white)
-![](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![](https://img.shields.io/badge/Laravel-FF2D20?style=flat&logo=laravel&logoColor=white)
-![](https://img.shields.io/badge/Django-092E20?style=flat&logo=django&logoColor=white)
-![](https://img.shields.io/badge/Vue.js-4FC08D?style=flat&logo=vue.js&logoColor=white)
-
-**Databases & Messaging**  
-![](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
-![](https://img.shields.io/badge/PostgreSQL-316192?style=flat&logo=postgresql&logoColor=white)
-![](https://img.shields.io/badge/Redis-DC382D?style=flat&logo=redis&logoColor=white)
-
-**DevOps & Cloud**  
-![](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
-![](https://img.shields.io/badge/Kubernetes-326CE5?style=flat&logo=kubernetes&logoColor=white)
-![](https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazonaws&logoColor=white)
-![](https://img.shields.io/badge/DigitalOcean-0080FF?style=flat&logo=digitalocean&logoColor=white)
-
-**Other Tools**  
-![](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
-![](https://img.shields.io/badge/Bash-4EAA25?style=flat&logo=gnu-bash&logoColor=white)
-![](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+</div>
 
 ---
 
-## 📊 GitHub Stats
+```diff
+- A nightly workflow measured in hours
++ The same workflow measured in minutes
+```
 
-| ![Stats](https://github-readme-stats.vercel.app/api?username=ponickkhan&show_icons=true&theme=tokyonight&count_private=true&hide=contribs) | ![Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=ponickkhan&layout=compact&theme=tokyonight) |
-| --- | --- |
+That’s one change I helped a team ship. The part I’m proudest of is what happened on a bad night. If processing stopped halfway through, we could see where it stopped and retry that stage. We’d already fetched the data once. Once was enough.
 
----
+I’ve spent **10+ years building backend software**. These days my work ranges from deciding how to migrate a live application with the team to figuring out why two workers are waiting on the same row.
 
-## ✨ Quote of the Day
-<!--QUOTE_START-->
-> "Any problem in computer science can be solved with another layer of indirection. But that usually will create another problem." — **David Wheeler**
-<!--QUOTE_END-->
+## In production
 
----
+| | |
+| :--- | :--- |
+| **Platform modernization** | Helped lead a live migration from CodeIgniter to Laravel. I redesigned the reporting pipeline around separate fetch and processing stages and made progress visible to the people operating it. |
+| **Multi-tenant SaaS** | Built a TypeScript integration that turns incoming webhooks into contact updates and timeline events. Each customer had their own field mappings, account connections, and subscription. |
+| **Go services** | Built an email verification backend with an API, bulk CSV processing, background workers, and usage-based credits. A single lookup and a large upload shared the same billing model. |
+| **Commerce engineering** | Worked on storefronts with millions of products, built custom Magento modules, and migrated legacy installations. At that scale, a little extra work per product becomes a very long afternoon. |
 
+## Under the hood
+
+**Three questions I bring to a design review**
+
+> What happens if this runs twice?  
+> How will the person on call know where it stopped?  
+> Can we ship the first part while the old system is still serving traffic?
+
+<details>
+<summary><strong>Open the toolbox</strong></summary>
+
+<br>
+
+| Work | Tools I use |
+| :--- | :--- |
+| Application backends | PHP · Laravel · Go · TypeScript · Node.js |
+| Data & concurrency | MySQL · PostgreSQL · Redis |
+| Queues & workers | Laravel Horizon · Asynq · RabbitMQ |
+| Infrastructure & observability | AWS · Docker · Linux · Nginx · Grafana |
+
+</details>
+
+## After hours
+
+I experiment with leader election in distributed systems and make short machine-learning lessons in Bangla. My favorite kind of lesson starts with a number small enough to work through by hand.
