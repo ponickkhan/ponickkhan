@@ -55,3 +55,7 @@ I’ve spent **10+ years building backend software**. These days my work ranges 
 ## After hours
 
 I experiment with leader election in distributed systems and make short machine-learning lessons in Bangla. My favorite kind of lesson starts with a number small enough to work through by hand.
+
+<!--QUOTE_START-->
+> "Walking on water and developing software from a specification are easy if both are frozen." — **Edward V. Berard**
+<!--QUOTE_END-->
