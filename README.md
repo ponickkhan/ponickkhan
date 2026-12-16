@@ -57,5 +57,5 @@ I’ve spent **10+ years building backend software**. These days my work ranges 
 I experiment with leader election in distributed systems and make short machine-learning lessons in Bangla. My favorite kind of lesson starts with a number small enough to work through by hand.
 
 <!--QUOTE_START-->
-> "Good code is its own best documentation." — **Steve McConnell**
+> "Any fool can write code that a computer can understand. Good programmers write code that humans can understand." — **Martin Fowler**
 <!--QUOTE_END-->
