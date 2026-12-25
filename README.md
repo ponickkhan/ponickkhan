@@ -57,5 +57,5 @@ I’ve spent **10+ years building backend software**. These days my work ranges 
 I experiment with leader election in distributed systems and make short machine-learning lessons in Bangla. My favorite kind of lesson starts with a number small enough to work through by hand.
 
 <!--QUOTE_START-->
-> "Measuring programming progress by lines of code is like measuring aircraft building progress by weight." — **Bill Gates**
+> "The trouble with programmers is that you can never tell what a programmer is doing until it's too late." — **Seymour Cray**
 <!--QUOTE_END-->
