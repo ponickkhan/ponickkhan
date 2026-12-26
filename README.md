@@ -57,5 +57,5 @@ I’ve spent **10+ years building backend software**. These days my work ranges 
 I experiment with leader election in distributed systems and make short machine-learning lessons in Bangla. My favorite kind of lesson starts with a number small enough to work through by hand.
 
 <!--QUOTE_START-->
-> "The trouble with programmers is that you can never tell what a programmer is doing until it's too late." — **Seymour Cray**
+> "Inside every large program, there is a small program trying to get out." — **Tony Hoare**
 <!--QUOTE_END-->
