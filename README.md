@@ -57,5 +57,5 @@ I’ve spent **10+ years building backend software**. These days my work ranges 
 I experiment with leader election in distributed systems and make short machine-learning lessons in Bangla. My favorite kind of lesson starts with a number small enough to work through by hand.
 
 <!--QUOTE_START-->
-> "Java is to JavaScript what car is to Carpet." — **Chris Heilmann**
+> "Debugging is like being the detective in a crime movie where you are also the murderer." — **Filipe Fortes**
 <!--QUOTE_END-->
